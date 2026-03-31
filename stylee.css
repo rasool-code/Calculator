@@ -1,0 +1,147 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Calculator Card */
+.cal {
+  width: 320px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Input Section */
+.cal #inp {
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.cal #inp input {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 22px;
+  text-align: right;
+  background: #0f0f1a;
+  color: #fff;
+  box-shadow: inset 0 3px 8px rgba(0,0,0,0.5);
+}
+
+/* Buttons Grid */
+.cal .butt {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Buttons */
+.cal .butt button {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: #2c2c44;
+  color: white;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* Hover Effect */
+.cal .butt button:hover {
+  transform: translateY(-3px);
+  background: #3f3f60;
+}
+
+/* Click Effect */
+.cal .butt button:active {
+  transform: scale(0.95);
+}
+
+/* Special Buttons (like = or clear) */
+.cal .butt .spe {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: black;
+}
+
+/* Operator Buttons */
+.cal .butt .op {
+  background: #6c63ff;
+}
+
+.cal .butt .op:hover {
+  background: #857dff;
+}
+/*
+.cal{
+   border: 2px solid red; 
+  height: 70vh;
+  width: 40vw;
+  /* position: fixed;
+  top: 10vh;
+  left: 26vw; 
+  
+
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+
+}
+.cal #inp{
+  height: 8vh;
+  
+
+}
+.cal #inp input{
+  width: 99%;
+  border-radius: 3px;
+  height: 100%;
+  font-size: larger;
+
+}
+.cal .butt {
+  margin-top: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  display: grid;
+grid-template-columns: 1fr 1fr 1fr ;
+}
+.cal .butt button{
+  height: 7vh;
+  font-weight: bolder;
+}
+.cal .butt .spe{
+  grid-column: 2/4;
+}*/
